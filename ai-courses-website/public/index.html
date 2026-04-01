@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Academy — Master AI with Expert-Led Courses</title>
+  <meta name="description" content="Join thousands of students learning AI, Machine Learning, and Prompt Engineering with hands-on, expert-led courses.">
+  <link rel="stylesheet" href="/css/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="/" class="logo">
+        <span class="logo-icon">⚡</span>
+        <span class="logo-text">AI Academy</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="/calendar.html">Calendar</a></li>
+        <li><a href="#instructors">Instructors</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="#courses" class="btn btn-primary">Enroll Now</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#courses">Courses</a></li>
+      <li><a href="/calendar.html">Calendar</a></li>
+      <li><a href="#instructors">Instructors</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#courses" class="btn btn-primary">Enroll Now</a></li>
+    </ul>
+  </div>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="container hero-inner">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        New cohorts starting this month — limited seats
+      </div>
+      <h1 class="hero-title">
+        Master AI &amp;<br>
+        <span class="gradient-text">Shape the Future</span>
+      </h1>
+      <p class="hero-subtitle">
+        Expert-led courses in AI fundamentals, prompt engineering, and ML engineering.
+        Join 7,000+ learners transforming their careers.
+      </p>
+      <div class="hero-actions">
+        <a href="#courses" class="btn btn-primary btn-lg">
+          Browse Courses
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="/calendar.html" class="btn btn-ghost btn-lg">
+          View Schedule
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-number">7,200+</span>
+          <span class="stat-label">Students Enrolled</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number">4.8★</span>
+          <span class="stat-label">Average Rating</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number">4</span>
+          <span class="stat-label">Expert Courses</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <div class="scroll-indicator"></div>
+    </div>
+  </section>
+
+  <!-- Trust Bar -->
+  <section class="trust-bar">
+    <div class="container">
+      <p class="trust-label">Trusted by students from</p>
+      <div class="trust-logos">
+        <span>Google</span>
+        <span>Meta</span>
+        <span>Microsoft</span>
+        <span>Amazon</span>
+        <span>OpenAI</span>
+        <span>Anthropic</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Courses -->
+  <section class="section" id="courses">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Our Courses</span>
+        <h2 class="section-title">Learn AI from the <span class="gradient-text">Best in the Field</span></h2>
+        <p class="section-subtitle">Hands-on curriculum designed with industry leaders. Real skills, real projects, real results.</p>
+      </div>
+
+      <!-- Filter pills -->
+      <div class="filter-pills" id="filterPills">
+        <button class="pill active" data-filter="all">All Courses</button>
+        <button class="pill" data-filter="Foundation">Foundation</button>
+        <button class="pill" data-filter="Generative AI">Generative AI</button>
+        <button class="pill" data-filter="Engineering">Engineering</button>
+        <button class="pill" data-filter="Business">Business</button>
+      </div>
+
+      <div class="courses-grid" id="coursesGrid">
+        <div class="loading-spinner">
+          <div class="spinner"></div>
+          <p>Loading courses…</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Calendar preview -->
+  <section class="section section-alt" id="schedule">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Upcoming Sessions</span>
+        <h2 class="section-title">Cohorts Starting <span class="gradient-text">This Month</span></h2>
+        <p class="section-subtitle">Secure your spot before seats fill up. Live cohorts include weekly Q&amp;A calls and peer accountability.</p>
+      </div>
+      <div id="upcomingSessions" class="upcoming-sessions">
+        <div class="loading-spinner"><div class="spinner"></div></div>
+      </div>
+      <div style="text-align:center;margin-top:32px;">
+        <a href="/calendar.html" class="btn btn-outline btn-lg">View Full Calendar →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Instructors -->
+  <section class="section" id="instructors">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Your Instructors</span>
+        <h2 class="section-title">Learn from <span class="gradient-text">Industry Veterans</span></h2>
+        <p class="section-subtitle">Our instructors don't just teach — they've built, deployed, and scaled real AI systems.</p>
+      </div>
+      <div class="instructors-grid" id="instructorsGrid">
+        <div class="loading-spinner"><div class="spinner"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section section-alt" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Student Stories</span>
+        <h2 class="section-title">What Our <span class="gradient-text">Students Say</span></h2>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"The AI Fundamentals course completely changed my career trajectory. Within 3 months of completing the course, I landed a junior ML engineer role. The curriculum is incredibly practical."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar" style="background:#6366f1;">AT</div>
+            <div>
+              <strong>Alex Turner</strong>
+              <span>Software Engineer → ML Engineer</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"Marcus's Prompt Engineering course is unlike anything else out there. I built an AI tool in week 2 that my company now uses daily. The ROI was immediate."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar" style="background:#8b5cf6;">JL</div>
+            <div>
+              <strong>Jennifer Liu</strong>
+              <span>Marketing Manager → AI Strategist</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"I've tried many ML courses but the Production ML Engineering course is the real deal. Priya covers everything you need to actually ship ML systems at scale. Worth every penny."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar" style="background:#ec4899;">RK</div>
+            <div>
+              <strong>Raj Kumar</strong>
+              <span>Data Scientist → ML Engineer</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="container" style="max-width:720px;">
+      <div class="section-header">
+        <span class="section-tag">FAQ</span>
+        <h2 class="section-title">Common <span class="gradient-text">Questions</span></h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>Do I need prior programming experience?</summary>
+          <p>It depends on the course. AI Fundamentals and AI for Business are designed for complete beginners. Prompt Engineering requires basic computer skills. ML Engineering requires Python and some ML knowledge.</p>
+        </details>
+        <details class="faq-item">
+          <summary>What if I'm not satisfied with the course?</summary>
+          <p>We offer a 30-day money-back guarantee on all courses. If you're not happy for any reason, contact us within 30 days and we'll refund you in full, no questions asked.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Is the access lifetime or time-limited?</summary>
+          <p>All purchases include lifetime access to the recorded content, slides, and resources. You also get access to all future course updates at no extra charge.</p>
+        </details>
+        <details class="faq-item">
+          <summary>How does the live cohort format work?</summary>
+          <p>When you enroll in a cohort, you get structured weekly modules, live Q&A calls with your instructor, peer accountability, and a private community. You can also choose to go self-paced if that works better for your schedule.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Do I get a certificate?</summary>
+          <p>Yes! Upon completing all modules and the final project, you receive a shareable certificate of completion that you can add to your LinkedIn profile and resume.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Are there team or corporate discounts?</summary>
+          <p>Yes — we offer volume discounts for teams of 5 or more. Contact us at the form below for a custom quote.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section section-alt" id="contact">
+    <div class="container" style="max-width:600px;">
+      <div class="section-header">
+        <span class="section-tag">Contact</span>
+        <h2 class="section-title">Get in <span class="gradient-text">Touch</span></h2>
+        <p class="section-subtitle">Have a question? We usually reply within a few hours.</p>
+      </div>
+      <form class="contact-form" id="contactForm">
+        <div class="form-group">
+          <label for="contactName">Full Name</label>
+          <input type="text" id="contactName" name="name" placeholder="Your name" required>
+        </div>
+        <div class="form-group">
+          <label for="contactEmail">Email Address</label>
+          <input type="email" id="contactEmail" name="email" placeholder="you@example.com" required>
+        </div>
+        <div class="form-group">
+          <label for="contactMessage">Message</label>
+          <textarea id="contactMessage" name="message" rows="5" placeholder="Your question or message…" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full" id="contactSubmit">
+          Send Message
+        </button>
+        <div id="contactResult" class="form-result"></div>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="/" class="logo">
+            <span class="logo-icon">⚡</span>
+            <span class="logo-text">AI Academy</span>
+          </a>
+          <p>Empowering the next generation of AI practitioners with world-class education.</p>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col">
+            <h4>Courses</h4>
+            <ul>
+              <li><a href="#courses">AI Fundamentals</a></li>
+              <li><a href="#courses">Prompt Engineering</a></li>
+              <li><a href="#courses">ML Engineering</a></li>
+              <li><a href="#courses">AI for Business</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Company</h4>
+            <ul>
+              <li><a href="#instructors">About Us</a></li>
+              <li><a href="#testimonials">Success Stories</a></li>
+              <li><a href="/calendar.html">Schedule</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Support</h4>
+            <ul>
+              <li><a href="#faq">FAQ</a></li>
+              <li><a href="#contact">Help Center</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">Terms of Service</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 AI Academy. All rights reserved.</p>
+        <p>Payments secured by Stripe. 30-day money-back guarantee.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Course Modal -->
+  <div class="modal-overlay" id="courseModal">
+    <div class="modal" id="modalContent"></div>
+  </div>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>
